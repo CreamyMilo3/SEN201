@@ -108,6 +108,8 @@ Submission files in Lab02/
 
 - SEN201_Lab02_Report.md
 
+- process_maturity.png
+
 Release title: SEN201 Lab 2
 
 Release tag: lab-02
